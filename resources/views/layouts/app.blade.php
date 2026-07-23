@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('titulo', 'Tech Solutions') | Gestión de Proyectos</title>
+    <title>@yield('titulo', 'Tech Solutions') | Gestion de Proyectos</title>
 
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
@@ -32,16 +32,15 @@
         @endif
 
         <h1 class="mb-6 text-2xl font-bold text-gray-800">
-            @yield('titulo', 'Gestión de Proyectos')
+            @yield('titulo', 'Gestion de Proyectos')
         </h1>
 
-        {{-- Aquí se inyecta el contenido particular de cada vista --}}
         @yield('contenido')
 
     </main>
 
     <footer class="mt-16 border-t border-gray-200 py-6 text-center text-xs text-gray-400">
-        Tech Solutions &copy; {{ date('Y') }} — Sistema de Gestión de Proyectos de stefany perez y keyla grandez
+        Tech Solutions &copy; {{ date('Y') }} 
     </footer>
 
 </body>

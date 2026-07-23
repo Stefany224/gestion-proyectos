@@ -51,7 +51,7 @@
                 @empty
                     <tr>
                         <td colspan="6" class="px-4 py-8 text-center text-gray-400">
-                            Aún no hay proyectos registrados.
+                            Aun no hay proyectos registrados.
                         </td>
                     </tr>
                 @endforelse
